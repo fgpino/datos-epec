@@ -1,0 +1,119 @@
+{
+  "archivos": {
+    "cobertura.csv": {
+      "bytes": 11706,
+      "sha256": "4184f05d783aa850d1bfe7c7d869703421a1dd4dde749685f7e32c4dbc605916"
+    },
+    "generacion_por_central/2024-12.csv": {
+      "bytes": 37274,
+      "sha256": "9620586066a6da9f4f486162ddfdd3eebc73f43813e1c90c179455dd6fa991a0"
+    },
+    "generacion_por_central/2025-01.csv": {
+      "bytes": 37562,
+      "sha256": "7ce40344edd2ec4b96a48e4c9d4e83759dc85a20a671afb402ab94afbb86e3c5"
+    },
+    "generacion_por_central/2025-02.csv": {
+      "bytes": 37912,
+      "sha256": "fda7f9e9d5ae4768508a8ac3fa33ee65f18c4abee141c719fd94b5c61d726baf"
+    },
+    "generacion_por_central/2025-03.csv": {
+      "bytes": 38077,
+      "sha256": "b7740383eb4148f96a282a6478dda04e30ed7203eb2ad6f6321800e5b5f4e1b1"
+    },
+    "generacion_por_central/2025-04.csv": {
+      "bytes": 37442,
+      "sha256": "fead192669da67f00f6be72c601b02d80c9a0d991b9902de3d8b66bf4a874997"
+    },
+    "generacion_por_central/2025-05.csv": {
+      "bytes": 38155,
+      "sha256": "1f1737aa6f32eb4f87d67d7a7192d550015ddb449708b1978d311b97e9dd7e3d"
+    },
+    "generacion_por_central/2025-06.csv": {
+      "bytes": 38620,
+      "sha256": "54f836139a65947ab0871fb4a3bfe196d155e7cbed223da8a77a78ae4e2b1659"
+    },
+    "generacion_por_central/2025-07.csv": {
+      "bytes": 39132,
+      "sha256": "6d36917db11b45e417631122106f7d750fb94fbc4a20726add9446e4e6e641d7"
+    },
+    "generacion_por_central/2025-08.csv": {
+      "bytes": 38377,
+      "sha256": "90f44b6fb9a22d0ba7ad4269f36a6e63decaca327138c13f6425b17e1704a6d7"
+    },
+    "generacion_por_central/2025-09.csv": {
+      "bytes": 38651,
+      "sha256": "770000183fd6b2cc7dc366c9bb66d0c9012737fff8b4451737b614c555c6a4e5"
+    },
+    "generacion_por_central/2025-10.csv": {
+      "bytes": 38778,
+      "sha256": "4e287a3d1d3c239079e3dd88f21bfb998df6f612ea1843b21d9510ab2edec214"
+    },
+    "generacion_por_central/2025-11.csv": {
+      "bytes": 39093,
+      "sha256": "ec7041c0c2a5bd243bc131a4b24777ac27bc258b6c0464806066e0ea732c9d94"
+    },
+    "generacion_por_central/2025-12.csv": {
+      "bytes": 40034,
+      "sha256": "0b9485d3997b7b054639bdb2754e1ffd48abe47b28908af388aca8cb8fe78f8d"
+    },
+    "generacion_por_central/2026-01.csv": {
+      "bytes": 39801,
+      "sha256": "c9d8c216a280f6d0cde6deb6284b1cf95ead915c872ddac3f407c18205a1925a"
+    },
+    "generacion_por_central/2026-02.csv": {
+      "bytes": 40234,
+      "sha256": "09adaa15cfe9f954e55e24f56a0de60a593bc0f2c24d6a7ff2b1a33700b79637"
+    },
+    "generacion_por_central/2026-03.csv": {
+      "bytes": 40837,
+      "sha256": "792dfecf6ef2bbadabef679a1e3ae0cc6db98a248756f069ee0d6e4ba5ef1561"
+    },
+    "generacion_por_central/2026-04.csv": {
+      "bytes": 40551,
+      "sha256": "15689e24639fd66be0b692412a33e5f27feeca5edf3afc8865b4585d5f2747f8"
+    },
+    "generacion_por_central/2026-05.csv": {
+      "bytes": 39917,
+      "sha256": "80716762c7823a6b67caee263550437e59ab820109b726e25ed29967993240ef"
+    },
+    "generacion_por_central/2026-06.csv": {
+      "bytes": 40106,
+      "sha256": "14f124a9941b8f32f6a8ec139a853f7c34492dedfe8853ff45c2f646177c8092"
+    },
+    "generacion_por_central/2026-07.csv": {
+      "bytes": 40666,
+      "sha256": "695c7c3a5dffae2b43f25544c5d05225de145d85af64d21fcd33caa85691edb2"
+    },
+    "generacion_por_central/2026-08.csv": {
+      "bytes": 41163,
+      "sha256": "1238ac6a8d6c9c1896c2adc2029c616ae98dd5bdb384a26d2856a5fe15d5b8b2"
+    },
+    "generacion_por_central/2026-09.csv": {
+      "bytes": 40547,
+      "sha256": "e1d78a2d1ab6a9c605127a62d85d7a555b2c78bd0c04f126bdb008c3549565ca"
+    },
+    "generacion_por_central/2026-10.csv": {
+      "bytes": 40352,
+      "sha256": "7b59fb0128e95dfb35501233f6cae7ba3b553f155d44c5a5e646ea5b1d10915b"
+    },
+    "generacion_por_central/2026-11.csv": {
+      "bytes": 41562,
+      "sha256": "c398771e06c2b0718b9a2d0a5fc529a9c8ac15121f3a1d9cd804c69ad9e7ba20"
+    },
+    "totales_mensuales.csv": {
+      "bytes": 16029,
+      "sha256": "a99bf1257f3723acd57f1df0ff8a357b0f8b9d91c77dc9fb727cbe8e20112a53"
+    }
+  },
+  "desde": "2024-12-01",
+  "esperadas": 730,
+  "estado": "completo",
+  "faltantes": [],
+  "formato": 1,
+  "fuente": "https://cammesaweb.cammesa.com/parte-post-operativo/",
+  "hasta_exclusivo": "2026-12-01",
+  "huella_vigencias": "3c32bf736c857baa15fc1625f16f2cf9fef8a8a0ca76dcf07597be8f443bb97d",
+  "mes": "2026-11",
+  "nota": "24 meses, componentes sin intercambios, Centro CEN; agrupación por central y código PO; para investigación operativa usar script 12 y novedades.",
+  "vigentes": 730
+}

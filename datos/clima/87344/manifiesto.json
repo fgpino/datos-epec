@@ -1,0 +1,43 @@
+{
+  "archivos": {
+    "diaria_publicada/2024.csv": {
+      "bytes": 15094,
+      "sha256": "f2e0df0b0704ac1beb57b1cae6ed3911338e3d8c3fc1e1b00157c0d3435961fc"
+    },
+    "diaria_publicada/2025.csv": {
+      "bytes": 18947,
+      "sha256": "034a6d8b694caaf8200a48ca19f979900999f34cdd3c5a6c798ce5c5f8d6b43b"
+    },
+    "diaria_publicada/2026.csv": {
+      "bytes": 18061,
+      "sha256": "7a2986c0e1747898e25dc8d7744e3ffde8b338ea9caeffe0d92b902b65ccb1fb"
+    },
+    "horaria_resumida/2024.csv": {
+      "bytes": 1508,
+      "sha256": "1f7399663af25cdc25e143821dd73035b033c1719402119060559422fd318a55"
+    },
+    "horaria_resumida/2025.csv": {
+      "bytes": 6533,
+      "sha256": "a335c4dcc2149a62e69f6220a6770c25d384d3be3f22b46dfe5b151b81fb141b"
+    },
+    "horaria_resumida/2026.csv": {
+      "bytes": 15573,
+      "sha256": "9cb258e64555c0daa023f088981413dea2df487f07ee6072f00833c8caf8b3a0"
+    }
+  },
+  "atribucion": "Datos de Meteostat y proveedores originales; transformados a resúmenes diarios. Códigos de fuente conservados.",
+  "estacion": "87344 Cordoba Aero",
+  "fuente": "Meteostat y sus proveedores de datos",
+  "licencia": "https://creativecommons.org/licenses/by/4.0/",
+  "metodologia": "Horas observadas GHCNh/METAR/SYNOP, UTC-3; no imputar modelos; valores min/max del muestreo horario no extremos absolutos. La serie diaria publicada se conserva separada e indica mezcla de fuentes. Días parciales se identifican explícitamente.",
+  "ultima_fecha_24h": "2026-12-28",
+  "ultima_fecha_observaciones": "2026-12-28",
+  "urls": [
+    "https://data.meteostat.net/hourly/2024/87344.csv.gz",
+    "https://data.meteostat.net/daily/2024/87344.csv.gz",
+    "https://data.meteostat.net/hourly/2025/87344.csv.gz",
+    "https://data.meteostat.net/daily/2025/87344.csv.gz",
+    "https://data.meteostat.net/hourly/2026/87344.csv.gz",
+    "https://data.meteostat.net/daily/2026/87344.csv.gz"
+  ]
+}

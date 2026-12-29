@@ -1,0 +1,20 @@
+{
+  "cierre": "2026-12-27",
+  "cobertura": {
+    "duplicadas": [],
+    "faltantes": [
+      "2026-12-27"
+    ],
+    "semana_actual_dias": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26"
+    ],
+    "ultima_fecha_en_periodos": "2026-12-26"
+  },
+  "estado": "parcial",
+  "manifiesto": "datos/semanal/2026-12-27/manifiesto.json"
+}

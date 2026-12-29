@@ -1,0 +1,177 @@
+{
+  "archivos": {
+    "01_cobertura.csv": {
+      "bytes": 2474,
+      "sha256": "94901483aaebbf0d6a997767c1eeaa5afbd451f0383b499ab611b056ba4c1c58"
+    },
+    "04_generacion_horaria_epec/2026-12-14.csv": {
+      "bytes": 79733,
+      "sha256": "ebd7446a2cd24f4e624e6c5baf95456093d360115d269721139521518d538d15"
+    },
+    "04_generacion_horaria_epec/2026-12-15.csv": {
+      "bytes": 80119,
+      "sha256": "aa33632fd52d4a2e3e9f671a781c15f931ae7499c920d859ee3406243b99a549"
+    },
+    "04_generacion_horaria_epec/2026-12-16.csv": {
+      "bytes": 81247,
+      "sha256": "2b732f61442a631127cf2fd0f66614a94b74bba0b4b6fb27d7ea7f809e61a1e0"
+    },
+    "04_generacion_horaria_epec/2026-12-17.csv": {
+      "bytes": 82040,
+      "sha256": "6fe15e901e86c83c146859bc786dcc6690acbeb5d57ff6e3971ede8a7bf33d81"
+    },
+    "04_generacion_horaria_epec/2026-12-18.csv": {
+      "bytes": 80759,
+      "sha256": "cf2f2b9b89a164049b5bdbbf60c9c48beb677c04d7519596139c0715d41bc525"
+    },
+    "04_generacion_horaria_epec/2026-12-19.csv": {
+      "bytes": 80720,
+      "sha256": "25a8d5803a9b2e213ca97fb271ea96f092c840c811492359e5bbeb4ed4092dae"
+    },
+    "04_generacion_horaria_epec/2026-12-20.csv": {
+      "bytes": 80768,
+      "sha256": "e06642228be4840d21a57ea6067d2df013ec8b4fceaad75bcd3dfdc0743c1558"
+    },
+    "04_generacion_horaria_epec/2026-12-21.csv": {
+      "bytes": 82155,
+      "sha256": "199b0b7546784504be4b1661a1603a77f6584c5ed6524777a0243b1833a6ef58"
+    },
+    "04_generacion_horaria_epec/2026-12-22.csv": {
+      "bytes": 82212,
+      "sha256": "016b4a62da17a44e2aa81a47724be8b80f0717535ad25731e9c5c0305dd38c28"
+    },
+    "04_generacion_horaria_epec/2026-12-23.csv": {
+      "bytes": 82140,
+      "sha256": "9ccb2abb45783bcde48e3120e27888cf71734688a37e23946a019fc357a68cb1"
+    },
+    "04_generacion_horaria_epec/2026-12-24.csv": {
+      "bytes": 82007,
+      "sha256": "a24eec625edf106129989e63e87e0b8338db9ddb1b6dc0a5bfa0924eee7f5070"
+    },
+    "04_generacion_horaria_epec/2026-12-25.csv": {
+      "bytes": 81031,
+      "sha256": "837e8dafbd8c3492d0f0a6d63766ecdd0abdfd687e2a1fb12aff5920d9e673c4"
+    },
+    "04_generacion_horaria_epec/2026-12-26.csv": {
+      "bytes": 80990,
+      "sha256": "6ac0ea85e801a789b12af26655ce7129289d60290447b31607b193195573bd63"
+    },
+    "05_novedades_epec.csv": {
+      "bytes": 57015,
+      "sha256": "15a00e0c48a7f569039d16d64e0456324981c023547248aa9cc32dcf2b84b1a6"
+    },
+    "06_scom_epec.csv": {
+      "bytes": 10722,
+      "sha256": "234f938254f6139017c883c670ea834898254d839820afc94f9ce135c48b3709"
+    },
+    "07_cvp_epec/2026-12-14.csv": {
+      "bytes": 778,
+      "sha256": "dd7da1bbb84f157ca9c4594fd3668a18285e2e87824ecfc40f290a67402158ec"
+    },
+    "07_cvp_epec/2026-12-15.csv": {
+      "bytes": 3362,
+      "sha256": "680bff7e414202b2b3cd1cf10a78f1f401f2952a599610874bf1eab8204d11ae"
+    },
+    "07_cvp_epec/2026-12-16.csv": {
+      "bytes": 8615,
+      "sha256": "b7ea03205c81870c8620460d7d13616ee0411e12c751dfffacb1489c4b93f08b"
+    },
+    "07_cvp_epec/2026-12-17.csv": {
+      "bytes": 14897,
+      "sha256": "ecc0cdf50f9e92faa04fb524a0a6dcfd3afb6f814469000d67ffe6c8c9517471"
+    },
+    "07_cvp_epec/2026-12-18.csv": {
+      "bytes": 11870,
+      "sha256": "f3b436b8fa3d3a23a585d6b4d6f359df7f77b9cce6c502630fc2cbf028a5f8f3"
+    },
+    "07_cvp_epec/2026-12-19.csv": {
+      "bytes": 11165,
+      "sha256": "4c8f70ad335c0d80fc531eff1534c36354a225ff0bc49bc8ae2ea7b0e97363b7"
+    },
+    "07_cvp_epec/2026-12-20.csv": {
+      "bytes": 10887,
+      "sha256": "407b7bef18fe169e500b9e8be055e3a70b3224461d51d0ae4de37296cbe91e82"
+    },
+    "07_cvp_epec/2026-12-21.csv": {
+      "bytes": 28430,
+      "sha256": "aef0c99f5168430f440c2e6c152fa1906340440fd867787702cfe895d114133b"
+    },
+    "07_cvp_epec/2026-12-22.csv": {
+      "bytes": 24550,
+      "sha256": "b160872b6fbc2ab8dd37ab987ce2cf5150c3ed5f6f96ac4847c3e28634f08489"
+    },
+    "07_cvp_epec/2026-12-23.csv": {
+      "bytes": 23130,
+      "sha256": "5ed64faf3482a428f3bd5faa12af0ec869a41019d8b38438fb7633e0e6d2bb5a"
+    },
+    "07_cvp_epec/2026-12-24.csv": {
+      "bytes": 16122,
+      "sha256": "8d4b69e31bbf200cba7568ace431146772f9f701d4ef1c7d52116b8b2173f3b9"
+    },
+    "07_cvp_epec/2026-12-25.csv": {
+      "bytes": 9859,
+      "sha256": "f038263bfc826f50488cde1dd4b9e1d25281c5ecb68701258db184e066622115"
+    },
+    "07_cvp_epec/2026-12-26.csv": {
+      "bytes": 9859,
+      "sha256": "52e2dcfc9667c5c94623e2989c28680910e701c3782eb1275fcd06bb0484f449"
+    },
+    "08_cmo_areas.csv": {
+      "bytes": 21988,
+      "sha256": "b5910698ef54af2cdf6df7766c7cc477fc1925be88e90239301a6b59b320c539"
+    },
+    "centro_centrales_diaria.csv": {
+      "bytes": 243131,
+      "sha256": "07b53678a12b7c0ccc53e0c7169e65fb2a7c11a336ad6a1a6f30da6c94decd97"
+    },
+    "epec_grupos_diaria.csv": {
+      "bytes": 530457,
+      "sha256": "c274327863141c92a6b18c39a7b3bf9421fbdf0c0a8262c427c30426067d084c"
+    },
+    "generacion_ambitos_diaria.csv": {
+      "bytes": 59744,
+      "sha256": "7a4f579139b3ae995d4063d2bd9dca448244840fd7985992a19c32ec3e74bc24"
+    },
+    "totales_diarios.csv": {
+      "bytes": 11370,
+      "sha256": "daf3611100e3ca74a82f954b3f2aa5dddcbe18627eea8a08633ad9cca7bde34a"
+    }
+  },
+  "cierre": "2026-12-27",
+  "cobertura": {
+    "duplicadas": [],
+    "faltantes": [
+      "2026-12-27"
+    ],
+    "semana_actual_dias": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26"
+    ],
+    "ultima_fecha_en_periodos": "2026-12-26"
+  },
+  "comparacion_52_semanas": [
+    "2025-12-22",
+    "2025-12-28"
+  ],
+  "estado": "parcial",
+  "formato": 1,
+  "fuente": "https://cammesaweb.cammesa.com/parte-post-operativo/",
+  "huella_vigencias": "36da18a4b981b9d080691c4df0b86808d2498eda4d1b6b857dd391acf209e6e0",
+  "metodologia": "EPEC: filtros operativos acordados; Centro: CEN; SADI: componentes, intercambio N. Los agregados CC de las tablas horarias no se suman con componentes. No confundir ausencias con cero.",
+  "semana_actual": [
+    "2026-12-21",
+    "2026-12-27"
+  ],
+  "semana_anterior": [
+    "2026-12-14",
+    "2026-12-20"
+  ],
+  "serie_12_semanas": [
+    "2026-10-05",
+    "2026-12-27"
+  ]
+}
